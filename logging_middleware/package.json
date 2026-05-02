@@ -1,0 +1,14 @@
+{
+  "name": "logging-middleware",
+  "version": "1.0.0",
+  "description": "Reusable logging middleware for AffordMed evaluation services",
+  "main": "logger.js",
+  "scripts": {
+    "test": "node -e \"const {Log}=require('./logger'); Log('backend','info','middleware','Logger test successful');\""
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "keywords": ["logging", "middleware", "backend"],
+  "license": "MIT"
+}
